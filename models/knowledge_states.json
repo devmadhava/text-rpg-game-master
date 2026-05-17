@@ -1,0 +1,11 @@
+{
+    "owner_entity_id": "char_ellania",
+    "subject_type": "event",
+    "subject_id": "event_991",
+    "knowledge_type": "suspicion",
+    "certainty": 0.61,
+    "visibility": "private",
+    "knowledge_data": {
+        "belief": "Kemmy met dangerous undead nobles."
+    }
+}

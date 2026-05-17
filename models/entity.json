@@ -1,0 +1,24 @@
+{
+    "id": "char_kemmy",
+    "type": "character",
+    "name": "Kemmy",
+    "core_data": {
+        "race": "human"
+    },
+    "current_state": {
+        "gold": 41,
+        "mood": "emotionally conflicted",
+        "inventory": [
+            "coat_001"
+        ],
+        "emotions": {
+            "fear_of_rejection": 61,
+            "comfort_with_ellania": 88
+        },
+        "curses": {
+            "rabbit_curse": {
+                "friskyness": 14
+            }
+        }
+    }
+}

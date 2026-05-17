@@ -1,0 +1,9 @@
+{
+    "event_id": "event_8988",
+    "target_entity_id": "char_kemmy",
+    "effect_type": "emotional_change",
+    "changes": {
+        "fear_of_rejection": 14,
+        "dependency_on_ellania": -8
+    }
+}
